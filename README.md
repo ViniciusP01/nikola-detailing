@@ -4,6 +4,8 @@ Site de uma empresa de estética automotiva de alto padrão no norte da Virgíni
 
 **Ver o site:** [nikola-site-seven.vercel.app](https://nikola-site-seven.vercel.app/)
 
+![Página inicial do site da Nikola](imagens/hero.jpg)
+
 > O código é do cliente e fica privado. Este repositório mostra o projeto: o objetivo, a arquitetura e o que eu desenvolvi.
 
 ---
@@ -33,6 +35,8 @@ O formulário de contato manda os dados para uma **função serverless** na Verc
 ### Showroom 3D
 Uma página com o carro em 3D (Three.js) onde dá para girar o carro e ver as peças separadas. O modelo original era pesado demais para a web, então montei um processo de otimização: converti de FBX para glTF e, com o gltf-transform, juntei vértices, simplifiquei a malha, reduzi e converti as texturas para WebP e comprimi com meshopt. O resultado ficou com **6,4 MB e cerca de 400 mil triângulos**.
 
+![Carro em 3D mostrando a película de proteção na frente](imagens/builder.jpg)
+
 ### Vídeo e animação
 - O vídeo do topo é cortado automaticamente por scripts com **ffmpeg**, em versões para computador e celular
 - As animações usam **anime.js**: títulos que surgem letra por letra, números que contam, efeito parallax e revelação ao rolar a página
@@ -43,6 +47,12 @@ Uma página com o carro em 3D (Three.js) onde dá para girar o carro e ver as pe
 - Dados estruturados (JSON-LD): `AutomotiveBusiness`, `Service`, `FAQPage`, `BreadcrumbList`, `VideoObject` e `WebSite`
 - Imagens de compartilhamento (1200×630) geradas automaticamente para cada página
 - Hierarquia de títulos corrigida e um script que audita o HTML final
+
+## Telas
+
+| Serviços | Especialidades |
+|---|---|
+| ![Seção de serviços](imagens/services.jpg) | ![Seção de especialidades: carros, motos, aviões, barcos e frotas](imagens/expertise.jpg) |
 
 ## Arquitetura
 
