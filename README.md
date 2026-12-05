@@ -2,6 +2,8 @@
 
 Site de uma empresa de estética automotiva de alto padrão no norte da Virgínia (EUA). Ela faz detalhamento, película de proteção de pintura (PPF), vitrificação e cuidados com aviões, barcos e frotas.
 
+**Ver o site:** [nikola-site-seven.vercel.app](https://nikola-site-seven.vercel.app/)
+
 > O código é do cliente e fica privado. Este repositório mostra o projeto: o objetivo, a arquitetura e o que eu desenvolvi.
 
 ---
